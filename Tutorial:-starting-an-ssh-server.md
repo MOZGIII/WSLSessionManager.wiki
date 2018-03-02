@@ -9,7 +9,7 @@ This example demonstrates how to run an ssh server in a bash session.
 
 ## Installing an `ssh` server
 
-To install ssh server, we'll run the following commands in bash on Ubuntu (in WSL):
+To install an ssh server, we'll run the following commands in bash on Ubuntu (in WSL):
 ```shell
 $ sudo apt update
 $ sudo apt install ssh
